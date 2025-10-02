@@ -35,7 +35,7 @@ public class CarsDAO {
         return cars;
     }
 
-
+    // Добавлен комментарий
     // Метод handleResultSet
     private Cars handleResultSet(ResultSet resultSet) throws SQLException {
         int carId = resultSet.getInt(F_ID);
